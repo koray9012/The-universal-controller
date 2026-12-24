@@ -43,7 +43,7 @@ It started as a simple cliff-avoidance test, but turned into a full-on crash cou
 
 ### Wiring & Connections:
 
-Below is the visual schematic diagram for Edge Detector 2.0.
+Below is the visual schematic diagram for The Universal Controller.
 
 ![image](https://github.com/koray9012/Edge-detecting-robot-2.0/blob/main/%D0%95%D0%BA%D1%80%D0%B0%D0%BD%D0%BD%D0%B0%20%D1%81%D0%BD%D0%B8%D0%BC%D0%BA%D0%B0%202026-07-29%20005514.png?raw=true)
 
@@ -86,9 +86,6 @@ The code can be found in repo: Universal controller code
 | 18650 battery | 1 | 5.91 USD | https://elimex.bg/product/85664-akumulator-3.7v-3400mah-lc18650-lava |
 | Power Switch | 1 | 0.35 USD | https://elimex.bg/product/44024-switch-smrs101-1-black | 
 | TP4056 | 1 | 1.73 USD | https://elimex.bg/product/92572-kit-k645-zariadno-za-li-ion-baterii-s-usb-micro | 
-
-
-## Very important: The motors came with the chasis because they are a kit and also the cables arent exacly 30 bc i cut them up and soldered them 
 
 ## Video for controller demo (https://www.youtube.com/watch?v=LWRgiCwD7JM)
 
