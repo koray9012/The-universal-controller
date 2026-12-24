@@ -5,13 +5,13 @@
 #include <Adafruit_SSD1306.h>
 
 // ==========================================
-// 📶 NETWORK & RECEIVER TARGET CONFIG
+// NETWORK & RECEIVER TARGET CONFIG
 // ==========================================
 // Replace with the MAC Address of your target ESP32 Rover / Receiver
 uint8_t receiverMac[] = {0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF}; 
 
 // ==========================================
-// 📌 PIN DEFINITIONS
+// PIN DEFINITIONS
 // ==========================================
 #define PIN_JOY_L_X   32
 #define PIN_JOY_L_Y   33
@@ -32,7 +32,7 @@ uint8_t receiverMac[] = {0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF};
 Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, -1);
 
 // ==========================================
-// 📦 ESP-NOW PACKET STRUCTURES
+// ESP-NOW PACKET STRUCTURES
 // ==========================================
 // Primary Universal Controller Packet Structure
 typedef struct ControllerPacket {
@@ -70,7 +70,7 @@ typedef struct TelemetryPacket {
 TelemetryPacket rxTelemetry;
 
 // ==========================================
-// ⚙️ GLOBALS & STATES
+// GLOBALS & STATES
 // ==========================================
 bool screenOK = false;
 bool linkActive = false;
@@ -101,7 +101,7 @@ void OnDataRecv(const esp_now_recv_info_t *recv_info, const uint8_t *incomingDat
 }
 
 // ==========================================
-// 🖥️ UI & TELEMETRY DISPLAY
+// UI & TELEMETRY DISPLAY
 // ==========================================
 void updateDisplay() {
   if (!screenOK) return;
@@ -152,7 +152,7 @@ void updateDisplay() {
 }
 
 // ==========================================
-// 🛠️ SETUP
+// SETUP
 // ==========================================
 void setup() {
   Serial.begin(115200);
@@ -202,7 +202,7 @@ void setup() {
 }
 
 // ==========================================
-// 🔄 MAIN LOOP
+// MAIN LOOP
 // ==========================================
 void loop() {
   unsigned long now = millis();
