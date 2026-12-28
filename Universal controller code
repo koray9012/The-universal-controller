@@ -253,7 +253,7 @@ void loop() {
     digitalWrite(PIN_LED_PWR, HIGH);
   }
 
-  // Update Diagnostic / Telemetry Display
+  // Update Diagnostics / Telemetry Display
   updateDisplay();
 
   delay(5);
